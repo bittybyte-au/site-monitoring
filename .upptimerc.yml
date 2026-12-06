@@ -35,6 +35,8 @@ sites:
     url: https://mossandtide.com.au
   - name: Mind & Heart Grief Counselling
     url: https://mindandheartgriefcounselling.com.au
+  - name: Never Outdated
+    url: https://neveroutdated.ai
 
 status-website:
   baseUrl: /site-monitoring
