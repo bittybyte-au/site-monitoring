@@ -13,7 +13,7 @@
     "time": 379,
     "timeDay": 185,
     "timeWeek": 295,
-    "timeMonth": 342,
+    "timeMonth": 339,
     "timeYear": 379,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 329,
     "timeDay": 103,
     "timeWeek": 161,
-    "timeMonth": 223,
+    "timeMonth": 213,
     "timeYear": 163,
     "dailyMinutesDown": {
       "2025-12-29": 40,
@@ -84,7 +84,7 @@
     "time": 933,
     "timeDay": 333,
     "timeWeek": 277,
-    "timeMonth": 304,
+    "timeMonth": 306,
     "timeYear": 844,
     "dailyMinutesDown": {
       "2026-01-15": 11,
@@ -153,7 +153,7 @@
     "time": 4813,
     "timeDay": 553,
     "timeWeek": 334,
-    "timeMonth": 360,
+    "timeMonth": 358,
     "timeYear": 4313,
     "dailyMinutesDown": {
       "2026-01-17": 122,
@@ -275,7 +275,7 @@
     "time": 2348,
     "timeDay": 207,
     "timeWeek": 248,
-    "timeMonth": 303,
+    "timeMonth": 293,
     "timeYear": 2057,
     "dailyMinutesDown": {
       "2026-01-12": 32,
@@ -345,7 +345,7 @@
     "time": 1690,
     "timeDay": 641,
     "timeWeek": 628,
-    "timeMonth": 890,
+    "timeMonth": 872,
     "timeYear": 1588,
     "dailyMinutesDown": {
       "2026-01-15": 26,
@@ -369,15 +369,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/guidedgrowth.com.au.ico",
     "slug": "guided-growth",
     "status": "down",
-    "uptime": "97.70%",
-    "uptimeDay": "98.94%",
-    "uptimeWeek": "82.91%",
-    "uptimeMonth": "94.19%",
-    "uptimeYear": "97.21%",
+    "uptime": "97.68%",
+    "uptimeDay": "91.39%",
+    "uptimeWeek": "81.84%",
+    "uptimeMonth": "93.95%",
+    "uptimeYear": "97.19%",
     "time": 6297,
     "timeDay": 0,
     "timeWeek": 6190,
-    "timeMonth": 5787,
+    "timeMonth": 5793,
     "timeYear": 6230,
     "dailyMinutesDown": {
       "2026-02-21": 155,
@@ -453,7 +453,7 @@
       "2026-12-19": 446,
       "2026-12-21": 973,
       "2026-12-22": 288,
-      "2026-12-26": 15
+      "2026-12-26": 124
     }
   },
   {
@@ -462,15 +462,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/talentjourney.com.au.ico",
     "slug": "talent-journey",
     "status": "down",
-    "uptime": "96.85%",
-    "uptimeDay": "99.27%",
-    "uptimeWeek": "86.99%",
-    "uptimeMonth": "95.84%",
-    "uptimeYear": "96.26%",
+    "uptime": "96.84%",
+    "uptimeDay": "91.73%",
+    "uptimeWeek": "85.92%",
+    "uptimeMonth": "95.59%",
+    "uptimeYear": "96.24%",
     "time": 1048,
     "timeDay": 0,
     "timeWeek": 1274,
-    "timeMonth": 1291,
+    "timeMonth": 1301,
     "timeYear": 1038,
     "dailyMinutesDown": {
       "2025-12-29": 39,
@@ -557,7 +557,7 @@
       "2026-12-19": 441,
       "2026-12-21": 576,
       "2026-12-22": 283,
-      "2026-12-26": 10
+      "2026-12-26": 119
     }
   },
   {
@@ -566,15 +566,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/capitallift.com.au.ico",
     "slug": "capital-lift-finance",
     "status": "down",
-    "uptime": "97.83%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "83.30%",
-    "uptimeMonth": "94.79%",
-    "uptimeYear": "97.37%",
+    "uptime": "97.81%",
+    "uptimeDay": "92.07%",
+    "uptimeWeek": "82.22%",
+    "uptimeMonth": "94.55%",
+    "uptimeYear": "97.35%",
     "time": 3245,
     "timeDay": 0,
     "timeWeek": 6373,
-    "timeMonth": 5599,
+    "timeMonth": 5581,
     "timeYear": 3532,
     "dailyMinutesDown": {
       "2026-02-18": 11,
@@ -647,7 +647,7 @@
       "2026-12-19": 437,
       "2026-12-21": 963,
       "2026-12-22": 278,
-      "2026-12-26": 6
+      "2026-12-26": 114
     }
   },
   {
@@ -656,11 +656,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/carmenrossitto.com.ico",
     "slug": "carmen-rossitto",
     "status": "down",
-    "uptime": "97.93%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "87.37%",
-    "uptimeMonth": "95.97%",
-    "uptimeYear": "97.50%",
+    "uptime": "97.92%",
+    "uptimeDay": "92.40%",
+    "uptimeWeek": "86.30%",
+    "uptimeMonth": "95.72%",
+    "uptimeYear": "97.48%",
     "time": 1339,
     "timeDay": 0,
     "timeWeek": 1426,
@@ -737,7 +737,7 @@
       "2026-12-19": 432,
       "2026-12-21": 567,
       "2026-12-22": 273,
-      "2026-12-26": 1
+      "2026-12-26": 109
     }
   },
   {
@@ -754,7 +754,7 @@
     "time": 1206,
     "timeDay": 419,
     "timeWeek": 285,
-    "timeMonth": 364,
+    "timeMonth": 355,
     "timeYear": 458,
     "dailyMinutesDown": {
       "2025-12-27": 11,
@@ -775,7 +775,7 @@
     "time": 1025,
     "timeDay": 374,
     "timeWeek": 235,
-    "timeMonth": 347,
+    "timeMonth": 349,
     "timeYear": 967,
     "dailyMinutesDown": {
       "2026-01-19": 27,
