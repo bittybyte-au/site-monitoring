@@ -13,7 +13,7 @@
     "time": 375,
     "timeDay": 346,
     "timeWeek": 267,
-    "timeMonth": 339,
+    "timeMonth": 334,
     "timeYear": 375,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 322,
     "timeDay": 122,
     "timeWeek": 135,
-    "timeMonth": 185,
+    "timeMonth": 184,
     "timeYear": 165,
     "dailyMinutesDown": {
       "2026-01-06": 13,
@@ -82,8 +82,8 @@
     "time": 926,
     "timeDay": 320,
     "timeWeek": 335,
-    "timeMonth": 303,
-    "timeYear": 820,
+    "timeMonth": 306,
+    "timeYear": 818,
     "dailyMinutesDown": {
       "2026-01-15": 11,
       "2026-01-16": 17,
@@ -151,8 +151,8 @@
     "time": 4766,
     "timeDay": 392,
     "timeWeek": 330,
-    "timeMonth": 358,
-    "timeYear": 4158,
+    "timeMonth": 356,
+    "timeYear": 4149,
     "dailyMinutesDown": {
       "2026-01-17": 122,
       "2026-01-19": 56,
@@ -220,7 +220,7 @@
     "time": 406,
     "timeDay": 129,
     "timeWeek": 226,
-    "timeMonth": 219,
+    "timeMonth": 221,
     "timeYear": 244,
     "dailyMinutesDown": {
       "2026-01-06": 13,
@@ -271,8 +271,8 @@
     "time": 2321,
     "timeDay": 312,
     "timeWeek": 291,
-    "timeMonth": 297,
-    "timeYear": 1980,
+    "timeMonth": 293,
+    "timeYear": 1976,
     "dailyMinutesDown": {
       "2026-01-12": 32,
       "2026-01-14": 307,
@@ -341,7 +341,7 @@
     "time": 1681,
     "timeDay": 1387,
     "timeWeek": 935,
-    "timeMonth": 864,
+    "timeMonth": 857,
     "timeYear": 1573,
     "dailyMinutesDown": {
       "2026-01-15": 26,
@@ -365,16 +365,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/guidedgrowth.com.au.ico",
     "slug": "guided-growth",
     "status": "down",
-    "uptime": "97.66%",
-    "uptimeDay": "98.94%",
-    "uptimeWeek": "95.58%",
-    "uptimeMonth": "93.21%",
-    "uptimeYear": "97.14%",
+    "uptime": "97.65%",
+    "uptimeDay": "91.83%",
+    "uptimeWeek": "94.56%",
+    "uptimeMonth": "92.98%",
+    "uptimeYear": "97.12%",
     "time": 6291,
     "timeDay": 0,
     "timeWeek": 6246,
-    "timeMonth": 5841,
-    "timeYear": 6206,
+    "timeMonth": 5844,
+    "timeYear": 6204,
     "dailyMinutesDown": {
       "2026-02-21": 105,
       "2026-02-22": 62,
@@ -452,7 +452,7 @@
       "2026-12-26": 262,
       "2026-12-28": 149,
       "2026-12-27": 19,
-      "2026-12-31": 15
+      "2026-12-31": 118
     }
   },
   {
@@ -461,15 +461,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/talentjourney.com.au.ico",
     "slug": "talent-journey",
     "status": "down",
-    "uptime": "96.84%",
-    "uptimeDay": "99.28%",
-    "uptimeWeek": "95.72%",
-    "uptimeMonth": "94.88%",
-    "uptimeYear": "96.19%",
+    "uptime": "96.82%",
+    "uptimeDay": "92.17%",
+    "uptimeWeek": "94.71%",
+    "uptimeMonth": "94.64%",
+    "uptimeYear": "96.17%",
     "time": 1050,
     "timeDay": 0,
     "timeWeek": 1491,
-    "timeMonth": 1333,
+    "timeMonth": 1325,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-01-06": 13,
@@ -557,7 +557,7 @@
       "2026-12-26": 257,
       "2026-12-28": 149,
       "2026-12-27": 14,
-      "2026-12-31": 10
+      "2026-12-31": 113
     }
   },
   {
@@ -566,16 +566,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/capitallift.com.au.ico",
     "slug": "capital-lift-finance",
     "status": "down",
-    "uptime": "97.84%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "95.87%",
-    "uptimeMonth": "93.86%",
-    "uptimeYear": "97.36%",
+    "uptime": "97.83%",
+    "uptimeDay": "92.50%",
+    "uptimeWeek": "94.85%",
+    "uptimeMonth": "93.62%",
+    "uptimeYear": "97.34%",
     "time": 3289,
     "timeDay": 0,
     "timeWeek": 6474,
-    "timeMonth": 5647,
-    "timeYear": 3609,
+    "timeMonth": 5626,
+    "timeYear": 3613,
     "dailyMinutesDown": {
       "2026-02-20": 55,
       "2026-02-19": 9,
@@ -649,7 +649,7 @@
       "2026-12-26": 252,
       "2026-12-28": 150,
       "2026-12-27": 9,
-      "2026-12-31": 6
+      "2026-12-31": 108
     }
   },
   {
@@ -658,15 +658,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/carmenrossitto.com.ico",
     "slug": "carmen-rossitto",
     "status": "down",
-    "uptime": "97.90%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "96.01%",
-    "uptimeMonth": "95.05%",
-    "uptimeYear": "97.43%",
+    "uptime": "97.88%",
+    "uptimeDay": "92.84%",
+    "uptimeWeek": "94.99%",
+    "uptimeMonth": "94.82%",
+    "uptimeYear": "97.41%",
     "time": 1340,
     "timeDay": 0,
     "timeWeek": 1312,
-    "timeMonth": 1274,
+    "timeMonth": 1276,
     "timeYear": 1371,
     "dailyMinutesDown": {
       "2026-02-21": 121,
@@ -742,7 +742,7 @@
       "2026-12-26": 247,
       "2026-12-28": 150,
       "2026-12-27": 4,
-      "2026-12-31": 1
+      "2026-12-31": 103
     }
   },
   {
@@ -759,7 +759,7 @@
     "time": 1160,
     "timeDay": 278,
     "timeWeek": 297,
-    "timeMonth": 347,
+    "timeMonth": 343,
     "timeYear": 448,
     "dailyMinutesDown": {}
   },
